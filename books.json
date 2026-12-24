@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "appName": "Al-Hikmah",
+  "studio": "AM Core Studio",
+  "updatedAt": "2026-12-25T00:00:00Z",
+  "categories": [
+    { "id": "history", "titleBn": "ইতিহাস", "titleEn": "History", "titleAr": "التاريخ", "repo": "al-hikmah-books-history" },
+    { "id": "qaomi",   "titleBn": "কওমি কিতাব", "titleEn": "Qaomi", "titleAr": "درس نظامي", "repo": "al-hikmah-books-qaomi" },
+    { "id": "aliya",   "titleBn": "আলিয়া কিতাব", "titleEn": "Aliya", "titleAr": "الكتب العالية", "repo": "al-hikmah-books-aliya" },
+    { "id": "hadith",  "titleBn": "হাদিস", "titleEn": "Hadith", "titleAr": "الحديث", "repo": "al-hikmah-books-hadith" }
+  ],
+  "books": []
+}
