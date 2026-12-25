@@ -2,9 +2,9 @@
     "schemaVersion":  1,
     "appName":  "Al-Hikmah",
     "studio":  "AM Core Studio",
-    "updatedAt":  "2026-12-25T01:10:18Z",
-    "totalBooks":  766,
-    "githubHostedCount":  6,
+    "updatedAt":  "2026-12-25T01:52:50Z",
+    "totalBooks":  767,
+    "githubHostedCount":  7,
     "categories":  [
                        {
                            "id":  "history",
@@ -36,6 +36,19 @@
                        }
                    ],
     "books":  [
+                  {
+                      "id":  "quran_sharif_madinah",
+                      "title":  "আল-কুরআনুল কারীম (মদিনা মুসহাফ)",
+                      "author":  "বাদশাহ ফাহাদ কুরআন প্রিন্টিং কমপ্লেক্স",
+                      "cat":  "islamic",
+                      "sub":  "কুরআন ও তাফসির",
+                      "size":  "78.7 MB",
+                      "pdfUrl":  "https://github.com/frerfree556677-cpu/al-hikmah-books-catalog/releases/download/quran-v1/quran_sharif_madinah.pdf",
+                      "backupUrl":  "https://archive.org/download/quran-madinah/quran-madina.pdf",
+                      "source":  "King Fahd Complex (Free Waqf Edition)",
+                      "hostedOn":  "github-release",
+                      "copyrightStatus":  "free-waqf-edition"
+                  },
                   {
                       "id":  "aliya_ebtedayi_1_001",
                       "title":  "আমার বাংলা বই",
