@@ -1,0 +1,79 @@
+{
+    "schemaVersion":  1,
+    "category":  "history",
+    "slug":  "classic-archive",
+    "titleBn":  "ক্লাসিক ইতিহাস (Archive.org)",
+    "titleEn":  "Classical History Sets (Internet Archive)",
+    "totalBooks":  5,
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "books":  {
+                  "value":  [
+                                {
+                                    "id":  "arch_tarikh_al_tabari_1",
+                                    "title":  "[PDF] Tarikh al-Tabari (English) — Tabari_Volume_01",
+                                    "author":  "Imam Ibn Jarir al-Tabari (رحمه الله)",
+                                    "cat":  "history",
+                                    "sub":  "বাগদাদ যুগ ও ক্লাসিক",
+                                    "size":  "20.8 MB",
+                                    "pdfUrl":  "https://archive.org/download/tarikh-al-tabari/Tabari_Volume_01.pdf",
+                                    "backupUrl":  "https://archive.org/details/tarikh-al-tabari",
+                                    "source":  "Internet Archive (archive.org)",
+                                    "hostedOn":  "internet-archive",
+                                    "copyrightStatus":  "public-domain-or-archive"
+                                },
+                                {
+                                    "id":  "arch_tarikh_al_tabari_2",
+                                    "title":  "[PDF] Tarikh al-Tabari (English) — Tabari_Volume_02",
+                                    "author":  "Imam Ibn Jarir al-Tabari (رحمه الله)",
+                                    "cat":  "history",
+                                    "sub":  "বাগদাদ যুগ ও ক্লাসিক",
+                                    "size":  "9.8 MB",
+                                    "pdfUrl":  "https://archive.org/download/tarikh-al-tabari/Tabari_Volume_02.pdf",
+                                    "backupUrl":  "https://archive.org/details/tarikh-al-tabari",
+                                    "source":  "Internet Archive (archive.org)",
+                                    "hostedOn":  "internet-archive",
+                                    "copyrightStatus":  "public-domain-or-archive"
+                                },
+                                {
+                                    "id":  "arch_tarikh_al_tabari_3",
+                                    "title":  "[PDF] Tarikh al-Tabari (English) — Tabari_Volume_03",
+                                    "author":  "Imam Ibn Jarir al-Tabari (رحمه الله)",
+                                    "cat":  "history",
+                                    "sub":  "বাগদাদ যুগ ও ক্লাসিক",
+                                    "size":  "10.2 MB",
+                                    "pdfUrl":  "https://archive.org/download/tarikh-al-tabari/Tabari_Volume_03.pdf",
+                                    "backupUrl":  "https://archive.org/details/tarikh-al-tabari",
+                                    "source":  "Internet Archive (archive.org)",
+                                    "hostedOn":  "internet-archive",
+                                    "copyrightStatus":  "public-domain-or-archive"
+                                },
+                                {
+                                    "id":  "arch_bookoftheend_ibnkathir_4",
+                                    "title":  "Book Of The End Al bidaya wan Nihaya english — Book_Of_The_End",
+                                    "author":  "Classical Archive",
+                                    "cat":  "history",
+                                    "sub":  "বাগদাদ যুগ ও ক্লাসিক",
+                                    "size":  "38.2 MB",
+                                    "pdfUrl":  "https://archive.org/download/BookOfTheEnd_ibnkathir/Book_Of_The_End.pdf",
+                                    "backupUrl":  "https://archive.org/details/BookOfTheEnd_ibnkathir",
+                                    "source":  "Internet Archive (archive.org)",
+                                    "hostedOn":  "internet-archive",
+                                    "copyrightStatus":  "public-domain-or-archive"
+                                },
+                                {
+                                    "id":  "arch_enthebeginningandtheend1_5",
+                                    "title":  "En The Beginning And The End (Al Bidaya Wan Nihaya by Abdur Rehman Al-Sheha) || Australian Islamic Library || www.australianislamiclibrary.org — en_The_Beginning_and_The_End (1)",
+                                    "author":  "Classical Archive",
+                                    "cat":  "history",
+                                    "sub":  "বাগদাদ যুগ ও ক্লাসিক",
+                                    "size":  "0.6 MB",
+                                    "pdfUrl":  "https://archive.org/download/EnTheBeginningAndTheEnd1/en_The_Beginning_and_The_End%20(1).pdf",
+                                    "backupUrl":  "https://archive.org/details/EnTheBeginningAndTheEnd1",
+                                    "source":  "Internet Archive (archive.org)",
+                                    "hostedOn":  "internet-archive",
+                                    "copyrightStatus":  "public-domain-or-archive"
+                                }
+                            ],
+                  "Count":  5
+              }
+}
