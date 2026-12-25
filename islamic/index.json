@@ -1,0 +1,24 @@
+{
+    "schemaVersion":  1,
+    "category":  "islamic",
+    "titleBn":  "ইসলামি বই ও কুরআন-তাফসির",
+    "titleEn":  "Islamic Books \u0026 Quran-Tafsir",
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "totalBooks":  439,
+    "sections":  [
+                     {
+                         "slug":  "quran-tafsir",
+                         "folder":  "01_Quran_Tafsir",
+                         "titleBn":  "কুরআন ও তাফসির",
+                         "totalBooks":  40,
+                         "jsonUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/islamic/quran-tafsir.json"
+                     },
+                     {
+                         "slug":  "general-books",
+                         "folder":  "02_General_Books",
+                         "titleBn":  "সাধারণ ইসলামি বই",
+                         "totalBooks":  399,
+                         "jsonUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/islamic/general-books.json"
+                     }
+                 ]
+}
