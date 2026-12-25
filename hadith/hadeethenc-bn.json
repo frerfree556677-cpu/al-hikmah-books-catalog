@@ -1,0 +1,58 @@
+{
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "apiKeyRequired":  false,
+    "baseUrl":  "https://hadeethenc.com/api/v1",
+    "endpoints":  {
+                      "rootCategories":  "https://hadeethenc.com/api/v1/categories/roots/?language=bn",
+                      "listByCategory":  "https://hadeethenc.com/api/v1/hadeeths/list/?language=bn\u0026category_id={ID}\u0026page=1\u0026per_page=20",
+                      "singleHadith":  "https://hadeethenc.com/api/v1/hadeeths/one/?language=bn\u0026id={HADITH_ID}"
+                  },
+    "categories":  {
+                       "value":  [
+                                     {
+                                         "id":  "1",
+                                         "title":  "আল-কুরআনুল কারীম ও কুরআন সংক্রান্ত বিবিধ বিদ্যা",
+                                         "hadeeths_count":  "58",
+                                         "parent_id":  null
+                                     },
+                                     {
+                                         "id":  "2",
+                                         "title":  "হাদীস ও হাদীস সংক্রান্ত বিবিধ বিদ্যা",
+                                         "hadeeths_count":  "9",
+                                         "parent_id":  null
+                                     },
+                                     {
+                                         "id":  "3",
+                                         "title":  "আকীদা",
+                                         "hadeeths_count":  "406",
+                                         "parent_id":  null
+                                     },
+                                     {
+                                         "id":  "4",
+                                         "title":  "ফিকহ ও উসূলে ফিকহ",
+                                         "hadeeths_count":  "905",
+                                         "parent_id":  null
+                                     },
+                                     {
+                                         "id":  "5",
+                                         "title":  "ফযীলত ও শিষ্ঠাচার",
+                                         "hadeeths_count":  "689",
+                                         "parent_id":  null
+                                     },
+                                     {
+                                         "id":  "6",
+                                         "title":  "দা‘ওয়াহ্ (আল্লাহর পথে আহ্বান) ও হিসবাহ (সৎকাজের আদেশ-অসৎকাজের নিষেধ)",
+                                         "hadeeths_count":  "89",
+                                         "parent_id":  null
+                                     },
+                                     {
+                                         "id":  "7",
+                                         "title":  "জীবনী ও ইতিহাস",
+                                         "hadeeths_count":  "146",
+                                         "parent_id":  null
+                                     }
+                                 ],
+                       "Count":  7
+                   }
+}
