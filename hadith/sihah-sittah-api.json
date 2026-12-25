@@ -1,0 +1,55 @@
+{
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "apiKeyRequired":  false,
+    "collections":  [
+                        {
+                            "id":  "ben-bukhari",
+                            "titleBn":  "সহিহ বুখারী",
+                            "titleEn":  "Sahih al-Bukhari",
+                            "jsonUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ben-bukhari.json",
+                            "arabicUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-bukhari.json",
+                            "source":  "fawazahmed0 Hadith API (No Key)"
+                        },
+                        {
+                            "id":  "ben-muslim",
+                            "titleBn":  "সহিহ মুসলিম",
+                            "titleEn":  "Sahih Muslim",
+                            "jsonUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ben-muslim.json",
+                            "arabicUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-muslim.json",
+                            "source":  "fawazahmed0 Hadith API (No Key)"
+                        },
+                        {
+                            "id":  "ben-tirmidhi",
+                            "titleBn":  "জামি তিরমিযী",
+                            "titleEn":  "Jami at-Tirmidhi",
+                            "jsonUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ben-tirmidhi.json",
+                            "arabicUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-tirmidhi.json",
+                            "source":  "fawazahmed0 Hadith API (No Key)"
+                        },
+                        {
+                            "id":  "ben-abudawud",
+                            "titleBn":  "সুনানে আবু দাউদ",
+                            "titleEn":  "Sunan Abi Dawud",
+                            "jsonUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ben-abudawud.json",
+                            "arabicUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-abudawud.json",
+                            "source":  "fawazahmed0 Hadith API (No Key)"
+                        },
+                        {
+                            "id":  "ben-nasai",
+                            "titleBn":  "সুনানে আন-নাসায়ী",
+                            "titleEn":  "Sunan an-Nasa\u0027i",
+                            "jsonUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ben-nasai.json",
+                            "arabicUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-nasai.json",
+                            "source":  "fawazahmed0 Hadith API (No Key)"
+                        },
+                        {
+                            "id":  "ben-ibnmajah",
+                            "titleBn":  "সুনানে ইবনে মাজাহ",
+                            "titleEn":  "Sunan Ibn Majah",
+                            "jsonUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ben-ibnmajah.json",
+                            "arabicUrl":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions/ara-ibnmajah.json",
+                            "source":  "fawazahmed0 Hadith API (No Key)"
+                        }
+                    ]
+}
