@@ -1,0 +1,43 @@
+{
+    "schemaVersion":  1,
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "allFreeNoKeyRequired":  true,
+    "apis":  [
+                 {
+                     "id":  "islamhouse",
+                     "name":  "IslamHouse API v3",
+                     "url":  "https://api3.islamhouse.com/v3/paV29H2gm56kvLPy/main/books/bn/bn/1/50/json",
+                     "use":  "562+ free Bengali Islamic books, Seerah, History \u0026 audio"
+                 },
+                 {
+                     "id":  "hadeethenc",
+                     "name":  "HadeethEnc API",
+                     "url":  "https://hadeethenc.com/api/v1/categories/roots/?language=bn",
+                     "use":  "Authentic translated Hadiths with explanations (2,300+ in Bengali)"
+                 },
+                 {
+                     "id":  "fawaz-hadith",
+                     "name":  "fawazahmed0 Hadith API",
+                     "url":  "https://cdn.jsdelivr.net/gh/fawazahmed0/hadith-api@1/editions.json",
+                     "use":  "Sihah Sittah Bengali \u0026 Arabic JSON"
+                 },
+                 {
+                     "id":  "quranenc",
+                     "name":  "QuranEnc API",
+                     "url":  "https://quranenc.com/api/v1/translation/sura/bengali_rwwad/1",
+                     "use":  "Official Bengali Quran translation (bengali_rwwad)"
+                 },
+                 {
+                     "id":  "alquran-cloud",
+                     "name":  "AlQuran Cloud API",
+                     "url":  "https://api.alquran.cloud/v1/surah/1/bn.bengali",
+                     "use":  "Bengali Quran text (bn.bengali, bn.hoque) \u0026 audio"
+                 },
+                 {
+                     "id":  "internet-archive",
+                     "name":  "Internet Archive JSON API",
+                     "url":  "https://archive.org/advancedsearch.php?q=islamic+history\u0026output=json",
+                     "use":  "Public-domain classical historical PDFs"
+                 }
+             ]
+}
