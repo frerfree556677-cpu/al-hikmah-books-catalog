@@ -4,9 +4,22 @@
     "slug":  "quran-tafsir",
     "titleBn":  "কুরআন ও তাফসির (IslamHouse বাংলা)",
     "titleEn":  "Quran \u0026 Tafsir (IslamHouse Bengali)",
-    "totalBooks":  40,
-    "updatedAt":  "2026-12-25T01:10:18Z",
+    "totalBooks":  41,
+    "updatedAt":  "2026-12-25T01:52:50Z",
     "books":  [
+                  {
+                      "id":  "quran_sharif_madinah",
+                      "title":  "আল-কুরআনুল কারীম (মদিনা মুসহাফ)",
+                      "author":  "বাদশাহ ফাহাদ কুরআন প্রিন্টিং কমপ্লেক্স",
+                      "cat":  "islamic",
+                      "sub":  "কুরআন ও তাফসির",
+                      "size":  "78.7 MB",
+                      "pdfUrl":  "https://github.com/frerfree556677-cpu/al-hikmah-books-catalog/releases/download/quran-v1/quran_sharif_madinah.pdf",
+                      "backupUrl":  "https://archive.org/download/quran-madinah/quran-madina.pdf",
+                      "source":  "King Fahd Complex (Free Waqf Edition)",
+                      "hostedOn":  "github-release",
+                      "copyrightStatus":  "free-waqf-edition"
+                  },
                   {
                       "id":  "ih_2846474",
                       "islamhouseId":  2846474,
