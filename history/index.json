@@ -1,0 +1,31 @@
+{
+    "schemaVersion":  1,
+    "category":  "history",
+    "titleBn":  "ইতিহাস ও সীরাত",
+    "titleEn":  "Islamic History \u0026 Seerah",
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "totalBooks":  80,
+    "sections":  [
+                     {
+                         "slug":  "seerah",
+                         "folder":  "01_Seerah",
+                         "titleBn":  "সীরাত ও নবীজীবন",
+                         "totalBooks":  47,
+                         "jsonUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/history/seerah.json"
+                     },
+                     {
+                         "slug":  "khulafa-history",
+                         "folder":  "02_Khulafa_History",
+                         "titleBn":  "খুলাফা, সাহাবী ও ইতিহাস",
+                         "totalBooks":  28,
+                         "jsonUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/history/khulafa-history.json"
+                     },
+                     {
+                         "slug":  "classic-archive",
+                         "folder":  "03_Classic_Archive",
+                         "titleBn":  "ক্লাসিক ইতিহাস (Archive.org)",
+                         "totalBooks":  5,
+                         "jsonUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/history/classic-archive.json"
+                     }
+                 ]
+}
