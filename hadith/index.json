@@ -1,0 +1,13 @@
+{
+    "schemaVersion":  1,
+    "category":  "hadith",
+    "titleBn":  "হাদিস ও সুন্নাহ",
+    "titleEn":  "Hadith \u0026 Sunnah",
+    "updatedAt":  "2026-12-25T01:10:18Z",
+    "sihahSittahApiUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/hadith/sihah-sittah-api.json",
+    "hadeethEncUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/hadith/hadeethenc-bn.json",
+    "islamHouseHadithPdfUrl":  "https://frerfree556677-cpu.github.io/al-hikmah-books-catalog/hadith/islamhouse-hadith-bn.json",
+    "pdfBooksCount":  47,
+    "sihahSittahCount":  6,
+    "hadeethEncCategoriesCount":  7
+}
